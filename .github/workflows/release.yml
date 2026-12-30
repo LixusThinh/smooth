@@ -30,6 +30,8 @@ jobs:
       - run: rustup update stable --no-self-update && rustup default stable
       - run: cargo test --workspace --locked
       - run: cargo build --release --locked -p smooth-shell
+      - name: It starts on a clean Windows, without the Visual C++ runtime
+        run: "! grep -qai vcruntime target/release/smooth.exe"
       - name: It says what it should
         run: test "$(target/release/smooth.exe --version | tr -d '\r')" = "Smooth ${TAG#v}"
       - run: mkdir out && cp target/release/smooth.exe notes.md out && cd out && sha256sum -t smooth.exe > SHA256SUMS.txt

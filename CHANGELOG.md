@@ -3,6 +3,12 @@
 What is under a version here becomes the text of its release, and what the program shows before it updates. So it is written for
 those who use Smooth: what they will notice, in plain words.
 
+## 0.6.2
+
+- Fixed: Smooth Lixus now starts and installs on computers without the Microsoft Visual C++ runtime. Version 0.6.1 stopped there with a message about a missing VCRUNTIME140.dll.
+- To install, download **Smooth-Lixus-0.6.2-win-x64.zip**, extract it and run **Start Lixus.cmd**. Or download **smooth.exe** and run `smooth.exe --install`.
+- The program is not signed, so Windows may warn before it first runs.
+
 ## 0.6.1
 
 ### Smooth Lixus for Windows 11 x64
